@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import BottomNavBar from './components/BottomNavBar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -114,6 +115,8 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+      <div className="h-16"></div>
+      <BottomNavBar />
     </>
   )
 }
